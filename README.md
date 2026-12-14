@@ -3,19 +3,21 @@ Guia de instalación
 
 Fuente: https://documentation.wazuh.com/current/installation-guide/index.html
 
-Indice
+--Indice
 
-Vista rápida del entorno, en produccion
+1.Vista rápida del entorno, en produccion
 
-Entorno de laboratorio, maquina virtual en Linux
+2.Entorno de laboratorio, maquina virtual en Linux
 
-Instalacion del servidor
-  Instalacion
+3.Instalacion del servidor
+  Instalacion-admin
   Funcionamiento y entorno
-  Accesos y creación de usuarios
+  Accesos y creación de usuarios-bholgado
   Observar equipos he incidencias
   
 
-Instalacion de los clientes
+4.Instalacion de los clientes
+  Despliegue de agentes
 
- Despliegue de agentes
+5.Medidas de prevencion/backups
+  Conexion SSH

@@ -4,7 +4,7 @@ Guia de instalación
 Fuente: https://documentation.wazuh.com/current/installation-guide/index.html
 
 --Indice
-0. ¿Que es?
+0. ¿Que es? <br>
   Herramienta de monitorio de bulneravilidades
 
 1.Vista rápida del entorno, en produccion

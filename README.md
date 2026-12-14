@@ -22,6 +22,8 @@ Fuente: https://documentation.wazuh.com/current/installation-guide/index.html
 
 4.Instalacion de los clientes
   Despliegue de agentes
+  <img width="435" height="220" alt="image" src="https://github.com/user-attachments/assets/d76c72b6-a245-4b98-96b8-fed61471f8c1" />
+
 
 5.Medidas de prevencion/backups
   Conexion SSH

@@ -14,6 +14,8 @@ Fuente: https://documentation.wazuh.com/current/installation-guide/index.html
   Funcionamiento y entorno
   Accesos y creación de usuarios-bholgado
   Observar equipos he incidencias
+
+4. Dashboard
   
 
 4.Instalacion de los clientes

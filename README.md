@@ -4,6 +4,8 @@ Guia de instalación
 Fuente: https://documentation.wazuh.com/current/installation-guide/index.html
 
 --Indice
+0. ¿Que es?
+  Herramienta de monitorio de bulneravilidades
 
 1.Vista rápida del entorno, en produccion
 

@@ -21,9 +21,18 @@ Fuente: https://documentation.wazuh.com/current/installation-guide/index.html
   
 
 4.Instalacion de los clientes
-  Despliegue del agente en sistema windows. Descargamos el msi
+  Despliegue del agente en windows. Descargamos el msi de la pagina de wazuh.
   <img width="435" height="220" alt="image" src="https://github.com/user-attachments/assets/d76c72b6-a245-4b98-96b8-fed61471f8c1" />
 
+  En caso de Linux, es diferente, ya que mediante la terminal, debemos de escribir el siguiente condigo, segun la distribución. Vamos a ejecutar en la terminal, los siguientes comandos.
+  
+  155  hostname
+  156  wget https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.14.7-1_amd64.deb && sudo WAZUH_MANAGER='192.168.1.27' WAZUH_AGENT_GROUP='default' WAZUH_AGENT_NAME='SRVKALI' dpkg -i ./wazuh-agent_4.14.7-1_amd64.deb
+  157  sudo systemctl daemon-reload
+  158  sudo systemctl enable wazuh-agent
+  159  sudo systemctl start wazuh-agent
+  160  sudo systemctl stats wazuh-agent
+  161  sudo systemctl status wazuh-agent
 
 5.Medidas de prevencion/backups
   Conexion SSH
